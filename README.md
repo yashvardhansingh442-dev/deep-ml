@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 1 problems · 0 labs · 2 math · 1 intuition
+**5** solved · 1 problems · 1 labs · 2 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-13 | [solution](problems/0002-transpose-of-a-matrix) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Design Your Own Activation Function](https://www.deep-ml.com/labs/9) | easy | 2026-12-13 | [solution](labs/0009-design-your-own-activation-function) |
 
 ## Math
 
