@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:15:41.504Z",
+  "generated_at": "2026-12-13T13:17:14.355Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -35,6 +35,19 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-13T12:15:25.477Z",
       "last_pushed_at": "2026-12-13T12:15:25.477Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-13T13:16:58.267Z",
+      "last_pushed_at": "2026-12-13T13:16:58.267Z",
+      "language": "python",
+      "lines": 2
     }
   }
 }
