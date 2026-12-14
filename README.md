@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 2 problems · 1 labs · 3 math · 1 intuition
+**8** solved · 2 problems · 1 labs · 4 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-13 | [solution](math/0001-derivatives-and-gradients) |
+| [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-14 | [solution](math/0007-vector-operations) |
 | [Gradient of a Weight Shared Across Passes](https://www.deep-ml.com/math-problems/141) | medium | 2026-12-13 | [solution](math/0141-gradient-of-a-weight-shared-across-passes) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-13 | [solution](math/0010-matrix-multiplication) |
 
