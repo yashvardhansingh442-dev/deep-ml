@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:58:20.633Z",
+  "generated_at": "2026-12-15T09:46:47.321Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -107,6 +107,19 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-14T02:58:19.845Z",
       "last_pushed_at": "2026-12-14T02:58:19.845Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-15T09:46:45.144Z",
+      "last_pushed_at": "2026-12-15T09:46:45.144Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
