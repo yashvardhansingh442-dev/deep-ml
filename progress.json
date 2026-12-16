@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:26:18.688Z",
+  "generated_at": "2026-12-16T06:47:38.154Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -133,6 +133,19 @@
       "last_pushed_at": "2026-12-15T10:26:16.150Z",
       "language": "python",
       "lines": 4
+    },
+    "problem:4": {
+      "kind": "problem",
+      "id": "4",
+      "title": "Calculate Mean by Row or Column",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/4",
+      "path": "problems/0004-calculate-mean-by-row-or-column",
+      "first_solved_at": "2026-12-16T06:47:35.170Z",
+      "last_pushed_at": "2026-12-16T06:47:35.170Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
